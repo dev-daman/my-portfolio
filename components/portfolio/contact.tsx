@@ -3,9 +3,9 @@ import { GithubIcon, LinkedinIcon } from "./brand-icons"
 import { Star } from "./accents"
 
 const links = [
-  { icon: GithubIcon, label: "GitHub", href: "https://github.com" },
-  { icon: LinkedinIcon, label: "LinkedIn", href: "https://linkedin.com" },
-  { icon: Mail, label: "Email", href: "mailto:you@example.com" },
+  { icon: GithubIcon, label: "GitHub", href: "https://github.com/dev-daman" },
+  { icon: LinkedinIcon, label: "LinkedIn", href: "https://linkedin.com/in/daman-makri-181ab1356/" },
+  { icon: Mail, label: "Email", href: "dev.damanlang@.com" },
 ]
 
 export function Contact() {
