@@ -66,7 +66,7 @@ export function Hero() {
           <div className="flex-1 p-3">
             <div className="h-full border-2 border-mauve/50 p-2">
               <img
-                src="/profile.png"
+                src="/dmn-profile.jpeg"
                 alt="Portrait of Daman Makri"
                 width={480}
                 height={480}
