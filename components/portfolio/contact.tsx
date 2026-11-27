@@ -21,7 +21,7 @@ export function Contact() {
             Got something in mind? Let&apos;s build it.
           </h2>
           <p className="mt-6 max-w-xl font-sans text-base leading-relaxed text-offwhite/70">
-            Open to engineering roles and collaborations across web, ML, and security.
+            Open to engineering roles and collaborations across web and ML.
           </p>
         </div>
 
