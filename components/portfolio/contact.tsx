@@ -5,7 +5,7 @@ import { Star } from "./accents"
 const links = [
   { icon: GithubIcon, label: "GitHub", href: "https://github.com/dev-daman" },
   { icon: LinkedinIcon, label: "LinkedIn", href: "https://linkedin.com/in/daman-makri-181ab1356/" },
-  { icon: Mail, label: "Email", href: "dev.damanlang@.com" },
+  { icon: Mail, label: "Email", href: "dev.damanlang@gmail.com" },
 ]
 
 export function Contact() {
