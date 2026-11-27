@@ -50,7 +50,7 @@ export function Hero() {
               <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/dev-daman"
               target="_blank"
               rel="noreferrer"
               className="group inline-flex items-center gap-3 border-2 border-panel/40 px-6 py-3 font-mono text-sm font-semibold uppercase tracking-widest text-offwhite transition-colors duration-300 hover:border-panel hover:bg-panel hover:text-charcoal"
