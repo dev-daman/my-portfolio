@@ -37,8 +37,9 @@ export function Hero() {
             [ 001 ] — Introduction
           </p>
           <h1 className="mt-8 font-serif text-[3.25rem] font-light leading-[0.92] tracking-[-0.02em] text-offwhite text-balance md:text-[6.5rem]">
-            I build robust software{" "}
-            <span className="text-outline-mauve">&amp; scalable</span> systems.
+            <span className="text-outline-mauve">Hi, I’m</span>
+            <br />
+            Daman Makri.
           </h1>
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <a
@@ -65,7 +66,7 @@ export function Hero() {
           <div className="flex-1 p-3">
             <div className="h-full border-2 border-mauve/50 p-2">
               <img
-                src="/dmn-profile.jpeg"
+                src="/profile.png"
                 alt="Portrait of Daman Makri"
                 width={480}
                 height={480}
@@ -75,7 +76,7 @@ export function Hero() {
           </div>
           <div className="flex items-center justify-between border-t-2 border-panel/25 px-5 py-4">
             <span className="font-mono text-[0.7rem] uppercase tracking-[0.3em] text-panel/70">
-              Daman Makri
+              Based in India
             </span>
             <span className="flex items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.3em] text-mauve">
               <span className="h-1.5 w-1.5 rounded-full bg-mauve" />
@@ -88,13 +89,12 @@ export function Hero() {
       {/* Sub-statement band */}
       <div className="relative grid grid-cols-1 border-2 border-panel/25 border-t-0 bg-slate md:grid-cols-3">
         <p className="border-b-2 border-panel/25 p-6 font-sans text-base leading-relaxed text-offwhite/85 md:col-span-2 md:border-b-0 md:border-r-2">
-          Software Engineer specializing in Web Development, Machine Learning, and
-          Cybersecurity, with domain expertise in Bioscience and Bioengineering.
+          Developer working across full-stack web and machine learning.
         </p>
         <div className="flex items-center gap-3 bg-panel p-6">
           <Star className="h-5 w-5 shrink-0 text-charcoal" />
           <span className="font-mono text-xs uppercase tracking-[0.2em] text-charcoal">
-            Web · ML · Security
+            Web · ML
           </span>
         </div>
       </div>

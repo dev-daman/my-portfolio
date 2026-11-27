@@ -16,7 +16,7 @@ export function SiteHeader() {
           className="group flex items-center gap-2 font-serif text-xl font-medium tracking-tight text-offwhite"
         >
           <Star className="h-4 w-4 text-mauve transition-transform duration-500 group-hover:rotate-90" />
-          Daman Makri
+          [Your Name]
         </a>
 
         <nav aria-label="Primary" className="flex items-center gap-4 sm:gap-8">

@@ -10,12 +10,21 @@ export function Star(props: SVGProps<SVGSVGElement>) {
 }
 
 const marqueeItems = [
-  "Web Development",
-  "Machine Learning",
-  "Cybersecurity",
-  "Data Structures",
-  "Bioinformatics",
-  "Systems Architecture",
+  "Next.js",
+  "React",
+  "TypeScript",
+  "Tailwind CSS",
+  "FastAPI",
+  "Node.js",
+  "PostgreSQL",
+  "Vercel",
+  "Python",
+  "PyTorch",
+  "Scikit-Learn",
+  "Pandas",
+  "NumPy",
+  "Vector Databases",
+  "Model Deployment",
 ]
 
 export function SkillsMarquee() {
@@ -29,7 +38,7 @@ export function SkillsMarquee() {
               <span className="px-8 font-mono text-sm uppercase tracking-[0.35em] text-offwhite">
                 {item}
               </span>
-              <Star className="h-3 w-3 shrink-0 text-mauve" />
+              <span aria-hidden="true" className="font-mono text-mauve/70">/</span>
             </span>
           ))}
         </div>

@@ -1,38 +1,19 @@
-import { Globe, Binary, BrainCircuit, ShieldCheck, Dna } from "lucide-react"
-import { Star } from "./accents"
-
 const skills = [
   {
-    icon: Globe,
-    title: "Web Development & Systems Architecture",
-    desc: "End-to-end applications, APIs, and infrastructure designed for scale and maintainability.",
+    title: "Full-Stack Web Development",
+    desc: "Building fast, responsive web applications and scalable backend APIs—from editorial frontends to production deployments.",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "FastAPI", "Node.js", "PostgreSQL"],
   },
   {
-    icon: Binary,
-    title: "Data Structures & Algorithms",
-    desc: "Rigorous algorithmic problem solving and performance-first engineering.",
-  },
-  {
-    icon: BrainCircuit,
-    title: "Machine Learning & Python",
-    desc: "Model development, data pipelines, and applied ML across research workloads.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Cybersecurity",
-    desc: "Secure provisioning, threat modeling, and hardening of Linux systems.",
-  },
-  {
-    icon: Dna,
-    title: "Bioinformatics & Data Analysis",
-    desc: "Transcriptomics, statistical analysis, and high-throughput biological data.",
+    title: "Machine Learning",
+    desc: "Designing, training, and deploying end-to-end machine learning models and data pipelines integrated directly into web applications.",
+    tags: ["Python", "PyTorch", "Scikit-Learn", "Pandas", "NumPy", "Vector Databases", "Model Deployment"],
   },
 ]
 
 export function Skills() {
   return (
     <section id="skills" className="mx-auto mt-20 max-w-7xl px-4 md:mt-28 md:px-6">
-      {/* Section header */}
       <div className="flex items-end justify-between border-2 border-panel/25 border-b-0 bg-slate px-6 py-5">
         <div>
           <p className="font-mono text-[0.7rem] uppercase tracking-[0.35em] text-mauve">
@@ -43,43 +24,39 @@ export function Skills() {
           </h2>
         </div>
         <span className="hidden font-mono text-xs uppercase tracking-[0.3em] text-offwhite/60 sm:inline">
-          05 Areas
+          02 Pillars
         </span>
       </div>
 
-      {/* Grid — shared borders, sharp edges */}
-      <div className="grid grid-cols-1 gap-px border-2 border-panel/25 bg-panel/25 sm:grid-cols-2 lg:grid-cols-3">
-        {skills.map((skill, i) => {
-          const Icon = skill.icon
-          return (
-            <div
-              key={skill.title}
-              className="group relative bg-charcoal p-6 transition-colors duration-300 hover:bg-mauve"
-            >
-              <div className="flex items-center justify-between">
-                <Icon className="h-6 w-6 text-mauve group-hover:text-offwhite" aria-hidden="true" />
-                <span className="font-mono text-xs text-offwhite/30">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-              </div>
-              <h3 className="mt-6 font-serif text-2xl font-light leading-tight text-offwhite text-balance">
-                {skill.title}
-              </h3>
-              <p className="mt-3 font-sans text-sm leading-relaxed text-offwhite/60 group-hover:text-offwhite/90">
-                {skill.desc}
-              </p>
+      <div className="grid grid-cols-1 items-stretch gap-px border-2 border-panel/25 bg-panel/25 md:grid-cols-2">
+        {skills.map((skill, i) => (
+          <article
+            key={skill.title}
+            className="group flex min-h-[25rem] flex-col bg-charcoal p-6 transition-colors duration-300 hover:bg-mauve md:p-8"
+          >
+            <div className="flex items-center justify-between border-b border-panel/20 pb-4">
+              <span className="font-mono text-xs uppercase tracking-[0.3em] text-mauve group-hover:text-offwhite">
+                {String(i + 1).padStart(2, "0")} / Core Pillar
+              </span>
             </div>
-          )
-        })}
-        {/* Signature filler cell */}
-        <div className="flex flex-col justify-between bg-panel p-6">
-          <Star className="h-6 w-6 text-charcoal" />
-          <p className="mt-6 font-mono text-sm uppercase leading-relaxed tracking-[0.15em] text-charcoal">
-            Full-stack
-            <br />
-            &amp; research
-          </p>
-        </div>
+            <h3 className="mt-7 font-serif text-3xl font-light leading-tight text-offwhite text-balance md:text-4xl">
+              {skill.title}
+            </h3>
+            <p className="mt-4 font-sans text-sm leading-relaxed text-offwhite/70 group-hover:text-offwhite/90 md:text-base">
+              {skill.desc}
+            </p>
+            <ul className="mt-auto flex flex-wrap gap-2 pt-8" aria-label={`${skill.title} tech stack`}>
+              {skill.tags.map((tag) => (
+                <li
+                  key={tag}
+                  className="border border-mauve/60 px-2.5 py-1.5 font-mono text-[0.65rem] text-offwhite/80 group-hover:border-offwhite/60"
+                >
+                  {tag}
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
       </div>
     </section>
   )

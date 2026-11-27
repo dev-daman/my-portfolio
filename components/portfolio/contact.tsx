@@ -18,7 +18,7 @@ export function Contact() {
             [ 004 ] — Get in Touch
           </p>
           <h2 className="mt-8 max-w-3xl font-serif text-5xl font-light leading-[0.95] tracking-[-0.02em] text-offwhite text-balance md:text-8xl">
-            Let&apos;s build something robust.
+            Got something in mind? Let&apos;s build it.
           </h2>
           <p className="mt-6 max-w-xl font-sans text-base leading-relaxed text-offwhite/70">
             Open to engineering roles and collaborations across web, ML, and security.
@@ -54,7 +54,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t-2 border-panel/25">
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-2 px-4 py-6 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-offwhite/50 md:flex-row md:items-center md:px-6">
-        <span>© {new Date().getFullYear()} Daman Makri</span>
+        <span>© {new Date().getFullYear()} Your Name</span>
         <span>Built with React &amp; Tailwind CSS</span>
       </div>
     </footer>
