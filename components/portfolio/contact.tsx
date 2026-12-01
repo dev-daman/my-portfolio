@@ -54,7 +54,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t-2 border-panel/25">
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-2 px-4 py-6 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-offwhite/50 md:flex-row md:items-center md:px-6">
-        <span>© {new Date().getFullYear()} Your Name</span>
+        <span>© {new Date().getFullYear()} Daman Makri</span>
         <span>Built with React &amp; Tailwind CSS</span>
       </div>
     </footer>
