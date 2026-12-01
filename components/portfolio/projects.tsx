@@ -1,34 +1,39 @@
 import { ArrowUpRight } from "lucide-react"
 import { Star } from "./accents"
 
-const projects = [
+interface Project {
+  index: string
+  title: string
+  role: string
+  desc: string
+  tags: string[]
+  href: string
+}
+
+const projects: Project[] = [
   {
     index: "01",
-    title: "Circular Economy Dashboard",
-    role: "Full-Stack",
-    desc: "A data-rich dashboard tracking resource reuse and material flows, with real-time metrics and a REST API backend.",
-    tags: ["React", "Node.js", "REST API", "PostgreSQL"],
+    title: "GeoAI Urban Site-Selection Engine",
+    role: "GeoAI · ML",
+    desc: "Divides Bengaluru into 1,270 Uber H3 (Res-9) hexagons, engineers spatial lag and POI entropy features from 10.5k+ OpenStreetMap POIs, and trains LightGBM with 5-fold Spatial Block CV (0.8524 ROC-AUC, 0.6890 PR-AUC) to flag 42 whitespace zones with per-cell SHAP drivers served via FastAPI.",
+    tags: ["Python", "LightGBM", "SHAP", "H3", "FastAPI", "MapLibre"],
+    href: "https://github.com/dev-daman/geo-site-scorer",
   },
   {
     index: "02",
-    title: "Transcriptomics Data Pipeline",
-    role: "Bioinformatics",
-    desc: "End-to-end automated pipeline for processing high-volume RNA sequencing data, with ML-driven quality control and reporting.",
-    tags: ["Python", "scikit-learn", "R", "CLI"],
+    title: "Spatial Workspace & Catchment Analyzer",
+    role: "Full-Stack GIS",
+    desc: "Interactive Web GIS platform for geodesic radius catchments (ST_DWithin), custom polygon containment (ST_Within, ST_Area), and GIST-indexed K-Nearest Neighbor lookups over PostGIS—complete with JWT auth, transactional CSV/GeoJSON bulk ingestion, and a live H3 GeoAI overlay.",
+    tags: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "PostGIS", "Docker"],
+    href: "https://github.com/dev-daman/spatial-workspace",
   },
   {
     index: "03",
-    title: "Secure Linux Provisioning",
-    role: "Cybersecurity",
-    desc: "Hardened, idempotent provisioning scripts automating secure server setup and compliance checks across fleets.",
-    tags: ["Bash", "Ansible", "OpenSCAP", "DevOps"],
-  },
-  {
-    index: "04",
-    title: "High-Throughput Task Scheduler",
-    role: "Systems",
-    desc: "A performance-focused scheduler built on custom data structures for low-latency job orchestration at scale.",
-    tags: ["C++", "Pure DSA", "Concurrency"],
+    title: "Bulk RNA-Seq Differential Expression Pipeline",
+    role: "Bioinformatics",
+    desc: "Reproducible R-based transcriptomics workflow analyzing airway smooth muscle RNA-Seq counts, covering count normalization, differential gene expression modeling, and publication-grade statistical visualization.",
+    tags: ["R", "RNA-Seq", "Bioconductor", "Data Analysis"],
+    href: "https://github.com/dev-daman/bioinformatics-portfolio",
   },
 ]
 
@@ -50,10 +55,15 @@ export function Projects() {
 
       {/* Case study briefs */}
       <div className="grid grid-cols-1 gap-px border-2 border-panel/25 bg-panel/25 md:grid-cols-2">
-        {projects.map((project) => (
-          <article
+        {projects.map((project, i) => (
+          <a
             key={project.index}
-            className="group flex flex-col bg-charcoal p-7 transition-colors duration-300 hover:bg-slate md:p-9"
+            href={project.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`group flex flex-col bg-charcoal p-7 transition-colors duration-300 hover:bg-slate md:p-9 ${
+              projects.length % 2 === 1 && i === projects.length - 1 ? "md:col-span-2" : ""
+            }`}
           >
             <div className="flex items-start justify-between border-b border-panel/20 pb-4">
               <div className="flex items-baseline gap-4">
@@ -82,7 +92,7 @@ export function Projects() {
                 </li>
               ))}
             </ul>
-          </article>
+          </a>
         ))}
       </div>
     </section>
