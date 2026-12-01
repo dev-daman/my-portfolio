@@ -1,13 +1,36 @@
 const skills = [
   {
-    title: "Full-Stack Web Development",
-    desc: "Building fast, responsive web applications and scalable backend APIs—from editorial frontends to production deployments.",
-    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "FastAPI", "Node.js", "PostgreSQL"],
+    title: "Full-Stack & Spatial Web",
+    desc: "Building interactive web applications, spatial REST APIs, and containerized backends—from MapLibre interfaces to PostGIS query engines.",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL / PostGIS",
+      "MapLibre GL JS",
+      "Docker",
+    ],
   },
   {
-    title: "Machine Learning",
-    desc: "Designing, training, and deploying end-to-end machine learning models and data pipelines integrated directly into web applications.",
-    tags: ["Python", "PyTorch", "Scikit-Learn", "Pandas", "NumPy", "Vector Databases", "Model Deployment"],
+    title: "Machine Learning & GeoAI",
+    desc: "Designing, validating, and serving spatial ML pipelines—from Uber H3 feature engineering and LightGBM modeling to SHAP explainability via FastAPI.",
+    tags: [
+      "Python",
+      "LightGBM",
+      "PyTorch",
+      "scikit-learn",
+      "SHAP",
+      "GeoPandas",
+      "Uber H3",
+      "FastAPI",
+    ],
+  },
+  {
+    title: "Bioinformatics & Data",
+    desc: "Analyzing high-dimensional biological datasets with reproducible statistical workflows for transcriptomics and differential expression.",
+    tags: ["R", "DESeq2", "Bulk RNA-Seq", "Pandas", "NumPy"],
   },
 ]
 
@@ -24,11 +47,11 @@ export function Skills() {
           </h2>
         </div>
         <span className="hidden font-mono text-xs uppercase tracking-[0.3em] text-offwhite/60 sm:inline">
-          02 Pillars
+          03 Pillars
         </span>
       </div>
 
-      <div className="grid grid-cols-1 items-stretch gap-px border-2 border-panel/25 bg-panel/25 md:grid-cols-2">
+      <div className="grid grid-cols-1 items-stretch gap-px border-2 border-panel/25 bg-panel/25 md:grid-cols-3">
         {skills.map((skill, i) => (
           <article
             key={skill.title}
