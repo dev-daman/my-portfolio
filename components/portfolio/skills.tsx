@@ -1,6 +1,6 @@
 const skills = [
   {
-    title: "Full-Stack & Spatial Web",
+    title: "Full-Stack",
     desc: "Building interactive web applications, spatial REST APIs, and containerized backends—from MapLibre interfaces to PostGIS query engines.",
     tags: [
       "Next.js",
@@ -14,7 +14,7 @@ const skills = [
     ],
   },
   {
-    title: "Machine Learning & GeoAI",
+    title: "Machine Learning",
     desc: "Designing, validating, and serving spatial ML pipelines—from Uber H3 feature engineering and LightGBM modeling to SHAP explainability via FastAPI.",
     tags: [
       "Python",
